@@ -15,13 +15,10 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ## Eugenio Varetti
-- 👨‍🎓 Graduated in Mathematical Engineering with a focus on Statistical Learning and its pratical implementation.
-- 📚 Passionate about applying maths to solve real-world problems.
-- 💻 Experienced in implementing machine learning algorithms and data analysis techniques.
 
 ## 🚀 Work
+- Software Engineer @ [BEO](https://beo.energy/)
 - Software Engineer @ [June (YC W21)](https://www.june.so/)
-- Currently working on some personal projects... 🤔
 
 ## 🎓 Education: 
 - MSc in Statistical Learning track of Mathematical Engineering @ Politecnico di Milano
